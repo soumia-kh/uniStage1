@@ -1,0 +1,7 @@
+
+*.log
+**/target/
+**/node_modules/
+.idea/
+.vscode/
+*.class
